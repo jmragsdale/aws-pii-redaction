@@ -1,0 +1,77 @@
+{
+  "title": "AWS PII Redaction",
+  "titleFontSize": 86,
+  "mobileTitle": [
+    "AWS PII",
+    "redaction"
+  ],
+  "eyebrow": "DATA PROTECTION",
+  "tagline": "Inspect the document-processing path.",
+  "mobileTagline": [
+    "Inspect the document",
+    "processing path."
+  ],
+  "description": [
+    "A Comprehend and Lambda reference for PII processing.",
+    "Source, a sample document and Terraform setup notes."
+  ],
+  "mobileDescription": [
+    "Comprehend and Lambda PII processing.",
+    "Source, sample input and setup notes."
+  ],
+  "footerLeft": "PYTHON",
+  "footerMiddle": "AWS / COMPREHEND / LAMBDA",
+  "footerRight": "DOCUMENT / DETECT / OUTPUT",
+  "diagram": [
+    "INPUT",
+    "DETECT",
+    "OUTPUT"
+  ],
+  "summary": "An AWS Comprehend and Lambda PII-processing reference with handler source, a sample input and Terraform setup documentation.",
+  "cards": [
+    {
+      "slug": "architecture",
+      "category": "ARCHITECTURE",
+      "title": "Follow the architecture",
+      "lines": [
+        "Review the components and the",
+        "documented processing or access flow."
+      ],
+      "footer": "DESIGN / REFERENCE FLOW",
+      "href": "aws-pii-redaction.svg"
+    },
+    {
+      "slug": "source",
+      "category": "IMPLEMENTATION",
+      "title": "Read the processing handler",
+      "lines": [
+        "Inspect document handling and",
+        "the redaction implementation."
+      ],
+      "footer": "SOURCE / REFERENCE CODE",
+      "href": "lambda/handler.py"
+    },
+    {
+      "slug": "setup",
+      "category": "GET STARTED",
+      "title": "Review the setup guide",
+      "lines": [
+        "Read prerequisites and setup steps",
+        "before adapting the example."
+      ],
+      "footer": "SETUP / CONFIGURATION",
+      "href": "#setup-guide"
+    },
+    {
+      "slug": "sample",
+      "category": "EXAMPLE INPUT",
+      "title": "Inspect the sample document",
+      "lines": [
+        "Review the bundled example input",
+        "alongside the processing notes."
+      ],
+      "footer": "SAMPLE / DOCUMENT INPUT",
+      "href": "samples/pii-sample.txt"
+    }
+  ]
+}
